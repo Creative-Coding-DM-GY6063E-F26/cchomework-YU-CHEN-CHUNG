@@ -1,0 +1,21 @@
+html, body { margin: 0; padding: 0; overflow: hidden; background: #0c111c; }
+body { width: 100vw; height: 100dvh; }
+canvas { display: block; touch-action: manipulation; }
+canvas:focus { outline: none; }
+canvas:focus-visible { outline: 1px solid #bfc7dc; outline-offset: -6px; }
+
+#hint {
+  position: fixed;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  left: 0;
+  right: 0;
+  margin: 0;
+  text-align: center;
+  color: #b2b6c2;
+  font: 11px/1.5 monospace;
+  letter-spacing: 0.08em;
+  pointer-events: none;
+  transition: opacity 0.6s ease;
+}
+#hint.hidden { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { #hint { transition: none; } }
