@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #101823; }
+#stage { width: 100%; height: 100%; }
+canvas { display: block; }
+#webcam { position: fixed; right: 20px; bottom: 20px; width: clamp(120px, 18vw, 224px); aspect-ratio: 1; overflow: hidden; background: #101823; }
+#webcam canvas { width: 100%; height: 100%; }
